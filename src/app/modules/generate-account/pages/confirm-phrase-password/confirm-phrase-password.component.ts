@@ -75,7 +75,7 @@ export class ConfirmPhrasePasswordComponent implements OnInit, OnDestroy {
       return;
     }
 
-    const newAccountPublicKey = await this.walletsService.generateNewWallet({
+    await this.walletsService.generateNewWallet({
       type: 'mnemonic_phrase',
       password: this.form.value.confirmPassword,
       mnemonicPhrase: this.form.value.confirmPhrase,
@@ -92,6 +92,4 @@ export class ConfirmPhrasePasswordComponent implements OnInit, OnDestroy {
 export interface IConfirmPhrasePasswordForm {
   confirmPhrase: string;
   confirmPassword: string;
-  isNewPhrase: boolean;
-  isNewPassword: boolean;
 }

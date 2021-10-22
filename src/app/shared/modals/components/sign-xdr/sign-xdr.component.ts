@@ -1,3 +1,6 @@
+// DEPRECATED, we are moving into XdrSignerComponent
+
+
 import { AfterViewInit, Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
 import { BehaviorSubject, merge, Observable, ReplaySubject, Subject, Subscription } from 'rxjs';
 import { filter, map, pluck, take, takeUntil, tap, withLatestFrom } from 'rxjs/operators';
